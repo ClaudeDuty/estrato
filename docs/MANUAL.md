@@ -1,5 +1,7 @@
 # Estrato user manual
 
+[Versão em português](MANUAL.pt-BR.md)
+
 This manual covers Estrato 1.0 for Windows: the application (`estrato.exe`) and the command-line
 tool (`estrato-cli.exe`). Names in **bold** are the buttons, menu items and options of the English
 interface.
