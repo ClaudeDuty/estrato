@@ -70,6 +70,7 @@ bin/estrato_tests --all --format=plain
 
 ## Documentation
 
+- [docs/MANUAL.md](docs/MANUAL.md): user manual, with every shortcut and command
 - [CONTRIBUTING.md](CONTRIBUTING.md): layout of the source and the rules of the project
 - [docs/FORMAT.md](docs/FORMAT.md): the `.estrato` file format
 
