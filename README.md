@@ -1,7 +1,7 @@
 # Estrato
 
-An encrypted plain-text notebook for Windows with git-like versioning, written in Free Pascal and
-Lazarus.
+An encrypted plain-text notebook for Windows and Linux with git-like versioning, written in Free
+Pascal and Lazarus. The Linux version is experimental.
 
 A notebook is a single `.estrato` file. Page text, titles, the page tree and the history are all
 encrypted in it. Every change adds a version and no version is ever deleted, so any earlier text
@@ -9,7 +9,7 @@ can be read, compared or restored.
 
 ## Features
 
-- Tree of pages and subpages, plain UTF-8 text in the native Windows edit control
+- Tree of pages and subpages, plain UTF-8 text
 - Pages open read-only; Edit and Commit make a new version, with an optional message
 - Encrypted drafts while editing
 - Page and notebook history with a line diff; restore one page or the whole notebook
@@ -40,6 +40,8 @@ without warranty, so keep backups.
 
 ## Build
 
+### Windows
+
 You need 64-bit Windows, 64-bit Lazarus with Free Pascal 3.2.2 or newer, and Git.
 
 1. Clone with the submodules: `git clone --recurse-submodules https://github.com/ClaudeDuty/estrato.git`
@@ -61,7 +63,21 @@ For a Release build add `--build-mode=Release`. It goes to `release/`, with the 
 If `lazbuild` reports a missing package, open the three `.lpk` files under `libs/` in the IDE once
 and compile them in this order: HashLib4Pascal, SimpleBaseLib4Pascal, CryptoLib4Pascal.
 
+### Linux
+
+On Debian 13, with the submodules in place:
+
+```
+sudo apt install fpc lazarus libqt6pas-dev libsqlite3-0
+sh tools/release_linux.sh 1.1.0
+```
+
+The package goes to `release/`. The application uses Qt 6, because the GTK 2 edit control has no
+undo.
+
 ## Tests
+
+On Linux, add `--os=linux --ws=nogui` to the first command.
 
 ```
 lazbuild tests/estrato_tests.lpi

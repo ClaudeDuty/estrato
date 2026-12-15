@@ -1,3 +1,5 @@
 # Notebook files (including test fixtures) are binary: never convert line endings.
 # Fixtures must stay byte-identical (CONTRIBUTING.md, rule 7).
 *.estrato binary
+# Shell scripts must keep LF to run on Linux.
+*.sh text eol=lf

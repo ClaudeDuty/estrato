@@ -3,6 +3,9 @@ program estrato_tests;
 {$mode objfpc}{$H+}
 
 uses
+  {$IFDEF UNIX}
+  cthreads, cwstring,
+  {$ENDIF}
   Classes, consoletestrunner,
   uTestCrypto,
   uTestStore,

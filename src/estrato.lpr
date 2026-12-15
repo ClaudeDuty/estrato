@@ -4,13 +4,13 @@ program estrato;
 
 uses
   {$IFDEF UNIX}
-  cthreads,
+  cthreads, clocale,  // clocale: dates in the format of the system
   {$ENDIF}
   {$IFDEF WINDOWS}
   Windows,
   {$ENDIF}
   Interfaces, // this includes the LCL widgetset
-  Forms, LCLTranslator, uSettings, uMainForm;
+  SysUtils, Forms, LCLTranslator, uSettings, uMainForm;
 
 {$R *.res}
 
@@ -30,6 +30,12 @@ begin
     PostMessage(HWND_BROADCAST, ShowInstanceMessage, 0, 0);
     Exit;
   end;
+  {$ENDIF}
+
+  {$IFDEF UNIX}
+  // clocale gives the short time the seconds of the long one.
+  DefaultFormatSettings.ShortTimeFormat :=
+    StringReplace(DefaultFormatSettings.ShortTimeFormat, ':ss', '', []);
   {$ENDIF}
 
   // RF60: the language chosen in Preferences, or the system's when empty.

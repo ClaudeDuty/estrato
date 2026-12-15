@@ -24,6 +24,8 @@ number. Codes such as RF24 or decision AX come from internal design notes that a
 
 ## Tools
 
+- Build the Linux package, on Linux: `sh tools/release_linux.sh <version>`. It uses the build mode
+  `Release Linux` with Qt 6.
 - Create the fixture of the current format version (once, then commit it):
   `lazbuild tests/make_fixture.lpi`, then `bin/make_fixture`. It writes
   `tests/fixtures/v<N>-basic.*` for the version this build writes and never overwrites a fixture.

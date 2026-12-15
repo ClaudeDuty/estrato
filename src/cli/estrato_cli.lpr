@@ -13,7 +13,7 @@ program estrato_cli;
 
 uses
   {$IFDEF UNIX}
-  cthreads,
+  cthreads, cwstring, clocale,
   {$ENDIF}
   SysUtils, Classes, DateUtils, uCrypto, uBytes, uStore, uVault, uNotebook,
   uRepo, uCommitText, uDrafts, uActivityLog, uVerify, uSession, uConsoleIO;

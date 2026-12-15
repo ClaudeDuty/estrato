@@ -135,7 +135,9 @@ begin
   LockOnMinimize := True;
   LockOnSuspend := True;
   CloseToTray := False;
-  MinimizeToTray := True;
+  // Decision CX: not every Linux desktop has a tray, and a window sent to a
+  // missing one could not be brought back.
+  MinimizeToTray := {$IFDEF WINDOWS}True{$ELSE}False{$ENDIF};
   LockOnCloseToTray := True;
   Language := '';
   AlphabeticalTree := False;

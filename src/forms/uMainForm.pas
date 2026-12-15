@@ -103,6 +103,8 @@ type
     FEditor: TMemo;
     FStatus: TStatusBar;
     FStatusFull: array[0..5] of string;  // per panel, for the tooltip
+    FStatusText: array[0..5] of string;  // per panel, and the width it needs
+    FStatusWidth: array[0..5] of Integer;
     FDraftTimer: TTimer;
     // backup (phase 6.2, RF52)
     FBackupTimer: TTimer;
@@ -172,6 +174,9 @@ type
     procedure ShowPage(const PageId: string);
     procedure ApplyEditorSettings;
     procedure SetPanelText(APanel: Integer; const AText: string; const AFull: string = '');
+    {$IFNDEF WINDOWS}
+    procedure FitStatusBar(Sender: TObject);
+    {$ENDIF}
     procedure UpdateStatus;
     procedure UpdatePageStatus;
     procedure ShowOpeningNotices;
@@ -323,7 +328,7 @@ resourcestring
   SConfirmMoveToTop = 'Move "%s" to the top level?';
   SConfirmMoveAbove = 'Move "%s" above "%s"?';
   SConfirmMoveBelow = 'Move "%s" below "%s"?';
-  SConfirmMoveNote = 'You can turn this question off in Menu > Confirm Page Moves.';
+  SConfirmMoveNote = 'You can turn this question off in Menu > Preferences.';
   SMovedToTrash = 'Moved "%s" to the Trash';
   SEditButton = 'Edit';
   SEditHint = 'Edit this page (Ctrl+E)';
@@ -430,6 +435,9 @@ const
   PanelPrevious = 5;
   PanelPadding = 8;        // pixels at 96 dpi, added to the width of the text
   PanelModeMaxWidth = 300; // same; long messages are whole in the tooltip
+  {$IFNDEF WINDOWS}
+  StatusBarMargin = 24;    // same; borders and the size grip
+  {$ENDIF}
   DraftInterval = 5000;  // ms (decision AS)
   IdleCheckInterval = 10000;  // ms
   BackupCheckInterval = 2000; // ms: looks for new versions (decision CQ)
@@ -620,6 +628,9 @@ begin
   // (RF74). SetPanelText fits each one to its text.
   while FStatus.Panels.Count < Length(FStatusFull) do
     FStatus.Panels.Add.Width := 0;
+  {$IFNDEF WINDOWS}
+  FStatus.OnResize := @FitStatusBar;
+  {$ENDIF}
 
   FTree := TTreeView.Create(Self);
   FTree.Parent := Self;
@@ -1602,7 +1613,7 @@ begin
   AddLine(FStatusFull[PanelMode]);
   FStatus.Hint := Full;
 
-  if (FStatus.Panels[APanel].Text = AText) and (FStatus.Panels[APanel].Width > 0) then
+  if (FStatusText[APanel] = AText) and (FStatusWidth[APanel] > 0) then
     Exit;
   Measure := TBitmap.Create;
   try
@@ -1617,9 +1628,50 @@ begin
   Inc(NewWidth, Scale96ToForm(PanelPadding));
   if APanel = PanelMode then
     NewWidth := Min(NewWidth, Scale96ToForm(PanelModeMaxWidth));
+  FStatusText[APanel] := AText;
+  FStatusWidth[APanel] := NewWidth;
+  {$IFDEF WINDOWS}
   FStatus.Panels[APanel].Text := AText;
   FStatus.Panels[APanel].Width := NewWidth;
+  {$ELSE}
+  FitStatusBar(nil);
+  {$ENDIF}
 end;
+
+{$IFNDEF WINDOWS}
+{ Windows cuts the last panels of a narrow bar; Qt squeezes all of them and
+  the texts overlap. So the panels that do not fit stay empty, the least
+  important ones first. The tooltip always has everything. }
+procedure TMainForm.FitStatusBar(Sender: TObject);
+const
+  Priority: array[0..5] of Integer = (PanelMode, PanelCaret, PanelZoom,
+    PanelPrevious, PanelVersion, PanelPage);
+var
+  I, Panel, Room: Integer;
+  Fits: Boolean;
+begin
+  Room := FStatus.ClientWidth - Scale96ToForm(StatusBarMargin);
+  for I := Low(Priority) to High(Priority) do
+  begin
+    Panel := Priority[I];
+    Dec(Room, FStatusWidth[Panel] + Scale96ToForm(PanelPadding));
+    Fits := Room >= 0;
+    if Fits then
+    begin
+      if FStatus.Panels[Panel].Text <> FStatusText[Panel] then
+        FStatus.Panels[Panel].Text := FStatusText[Panel];
+      if FStatus.Panels[Panel].Width <> FStatusWidth[Panel] then
+        FStatus.Panels[Panel].Width := FStatusWidth[Panel];
+    end
+    else
+    begin
+      FStatus.Panels[Panel].Text := '';
+      FStatus.Panels[Panel].Width := 0;
+      Inc(Room, FStatusWidth[Panel] + Scale96ToForm(PanelPadding));
+    end;
+  end;
+end;
+{$ENDIF}
 
 procedure TMainForm.UpdatePageStatus;
 var

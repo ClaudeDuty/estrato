@@ -35,6 +35,9 @@ uses
   {$IFDEF WINDOWS}
   Windows,
   {$ENDIF}
+  {$IFDEF UNIX}
+  termio,
+  {$ENDIF}
   Classes;
 
 var
@@ -128,6 +131,10 @@ var
   Buffer: array[0..1023] of WideChar;
   Len, Written: Integer;
 {$ENDIF}
+{$IFDEF UNIX}
+var
+  OldMode, NewMode: Termios;
+{$ENDIF}
 begin
   Write(Prompt);
   Flush(Output);
@@ -161,6 +168,23 @@ begin
     if Written < Length(Result) then
       FillChar(Result[Written], Length(Result) - Written, 0);
     SetLength(Result, Written);
+    Exit;
+  end;
+  {$ENDIF}
+  {$IFDEF UNIX}
+  // A terminal: the line is read as bytes too, with the echo off.
+  if (not Echo) and (IsATTY(StdInputHandle) = 1) and
+    (TCGetAttr(StdInputHandle, OldMode) = 0) then
+  begin
+    NewMode := OldMode;
+    NewMode.c_lflag := NewMode.c_lflag and not termio.ECHO;
+    TCSetAttr(StdInputHandle, TCSANOW, NewMode);
+    try
+      Result := ReadStdinLineBytes;
+    finally
+      TCSetAttr(StdInputHandle, TCSANOW, OldMode);
+      WriteLn;
+    end;
     Exit;
   end;
   {$ENDIF}

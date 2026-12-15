@@ -257,12 +257,21 @@ begin
 end;
 
 procedure TBackupTest.TestDefaultFolder;
+const
+  {$IFDEF WINDOWS}
+  Folder = 'C:\Notas\';
+  Chosen = 'D:\Cópias';
+  {$ELSE}
+  Folder = '/home/notas/';
+  Chosen = '/mnt/Cópias';
+  {$ENDIF}
 begin
-  AssertEquals('Next to the notebook', 'C:\Notas\Estrato Backups',
-    DefaultBackupFolder('C:\Notas\Diário.estrato'));
-  AssertEquals('Empty setting', 'C:\Notas\Estrato Backups',
-    ResolveBackupFolder('  ', 'C:\Notas\Diário.estrato'));
-  AssertEquals('Chosen folder', 'D:\Cópias', ResolveBackupFolder('D:\Cópias\', 'C:\Notas\Diário.estrato'));
+  AssertEquals('Next to the notebook', Folder + 'Estrato Backups',
+    DefaultBackupFolder(Folder + 'Diário.estrato'));
+  AssertEquals('Empty setting', Folder + 'Estrato Backups',
+    ResolveBackupFolder('  ', Folder + 'Diário.estrato'));
+  AssertEquals('Chosen folder', Chosen,
+    ResolveBackupFolder(Chosen + PathDelim, Folder + 'Diário.estrato'));
 end;
 
 initialization

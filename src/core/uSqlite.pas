@@ -4,8 +4,8 @@ unit uSqlite;
 
   Only what the store needs: open/close, plain execution, explicit
   transactions and prepared statements with TBytes blobs. Text is UTF-8.
-  The library (sqlite3.dll) is loaded on the first open and released
-  with the last close. }
+  The library (sqlite3.dll, or libsqlite3.so.0 on Linux) is loaded on
+  the first open and released with the last close. }
 
 {$mode objfpc}{$H+}
 
@@ -74,6 +74,14 @@ type
 
 implementation
 
+const
+  {$IFDEF LINUX}
+  // The name in the runtime package; libsqlite3.so is only in the -dev one.
+  SqliteLibrary = 'libsqlite3.so.0';
+  {$ELSE}
+  SqliteLibrary = '';  // the default of sqlite3dyn
+  {$ENDIF}
+
 resourcestring
   SSqliteError = 'Database error (%d): %s';
   SSqliteNoRow = 'The query returned no rows.';
@@ -95,7 +103,7 @@ var
   Utf8Name: UTF8String;
 begin
   inherited Create;
-  InitializeSQLite('');
+  InitializeSQLite(SqliteLibrary);
   FLibraryLoaded := True;
   Flags := SQLITE_OPEN_READWRITE or SQLITE_OPEN_FULLMUTEX;
   if CreateIfMissing then

@@ -2,8 +2,9 @@
 
 [English version](MANUAL.md)
 
-Este manual descreve o Estrato 1.0 para Windows: o aplicativo (`estrato.exe`) e a ferramenta de
-linha de comando (`estrato-cli.exe`). Os nomes em **negrito** são os botões, itens de menu e opções
+Este manual descreve o Estrato 1.0 e 1.1: o aplicativo (`estrato.exe`) e a ferramenta de linha de
+comando (`estrato-cli.exe`). Ele segue a versão para Windows. Para Linux, veja também
+[Estrato no Linux](#estrato-no-linux). Os nomes em **negrito** são os botões, itens de menu e opções
 da interface em português.
 
 **Conteúdo**
@@ -22,6 +23,7 @@ da interface em português.
 12. [Atalhos de teclado e mouse](#atalhos-de-teclado-e-mouse)
 13. [Linha de comando](#linha-de-comando)
 14. [Dúvidas e problemas](#dúvidas-e-problemas)
+15. [Estrato no Linux](#estrato-no-linux)
 
 ## Primeiros passos
 
@@ -518,3 +520,40 @@ arquivo convertido.
 
 **O que dá para ver no arquivo sem a senha?** Veja a seção Security do [README](../README.md), em
 inglês. O formato exato está em [FORMAT.md](FORMAT.md), também em inglês.
+
+## Estrato no Linux
+
+A versão para Linux é experimental. Ela abre os mesmos cadernos da versão para Windows, e este manual
+vale para ela, com as diferenças abaixo.
+
+### Instalar no Linux
+
+É preciso um sistema de 64 bits (x86_64).
+
+1. Instale as bibliotecas. No Debian 13 ou no Ubuntu 25.10:
+
+   ```
+   sudo apt install libqt6pas6 libsqlite3-0
+   ```
+
+   Em outras distribuições, procure os pacotes que têm `libQt6Pas.so.6` e `libsqlite3.so.0`. O Ubuntu
+   24.04 não tem o primeiro. A ferramenta de linha de comando só precisa do segundo.
+2. Extraia o pacote:
+
+   ```
+   tar -xzf estrato-1.1.0-linux-x86_64.tar.gz
+   ```
+
+3. Rode `./estrato` na pasta nova, ou `./estrato-cli` para a linha de comando.
+
+### Diferenças
+
+- **O caderno não é bloqueado quando o computador é suspenso.** Bloqueie com Ctrl+L ou conte com o
+  bloqueio depois de alguns minutos sem uso.
+- **Minimizar para a Bandeja** vem desligada. Ligue só se o seu ambiente mostra ícones na bandeja: sem
+  eles, não há como trazer a janela de volta.
+- O Estrato pode ser aberto duas vezes, mas cada caderno só abre em uma janela por vez.
+- As chaves na memória não são protegidas contra gravação na área de troca (swap).
+- O clique duplo e Ctrl+← e Ctrl+→ seguem as regras do Qt para achar palavras.
+- Em uma janela estreita, a barra de status deixa de fora o que não cabe. Pare o mouse sobre ela para
+  ver tudo.

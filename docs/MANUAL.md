@@ -2,9 +2,10 @@
 
 [Versão em português](MANUAL.pt-BR.md)
 
-This manual covers Estrato 1.0 for Windows: the application (`estrato.exe`) and the command-line
-tool (`estrato-cli.exe`). Names in **bold** are the buttons, menu items and options of the English
-interface.
+This manual covers Estrato 1.0 and 1.1: the application (`estrato.exe`) and the command-line tool
+(`estrato-cli.exe`). It describes the Windows version. For Linux, see also
+[Estrato on Linux](#estrato-on-linux). Names in **bold** are the buttons, menu items and options of
+the English interface.
 
 **Contents**
 
@@ -22,6 +23,7 @@ interface.
 12. [Keyboard and mouse shortcuts](#keyboard-and-mouse-shortcuts)
 13. [Command-line tool](#command-line-tool)
 14. [Questions and problems](#questions-and-problems)
+15. [Estrato on Linux](#estrato-on-linux)
 
 ## Getting started
 
@@ -513,3 +515,40 @@ converted file.
 
 **What can someone see in the file without a password?** See the Security section of the
 [README](../README.md). The exact format is described in [FORMAT.md](FORMAT.md).
+
+## Estrato on Linux
+
+The Linux version is experimental. It opens the same notebooks as the Windows version, and this
+manual applies to it, with the differences below.
+
+### Install on Linux
+
+You need a 64-bit (x86_64) system.
+
+1. Install the libraries. On Debian 13 or Ubuntu 25.10:
+
+   ```
+   sudo apt install libqt6pas6 libsqlite3-0
+   ```
+
+   On other distributions, look for the packages that have `libQt6Pas.so.6` and `libsqlite3.so.0`.
+   Ubuntu 24.04 does not have the first one. The command-line tool only needs the second one.
+2. Extract the package:
+
+   ```
+   tar -xzf estrato-1.1.0-linux-x86_64.tar.gz
+   ```
+
+3. Run `./estrato` in the new folder, or `./estrato-cli` for the command-line tool.
+
+### Differences
+
+- **The notebook is not locked when the computer sleeps.** Lock it yourself with Ctrl+L, or rely on
+  the lock after some minutes without use.
+- **Minimize to the Tray** is off by default. Turn it on only if your desktop shows tray icons:
+  without them, there is no way to bring the window back.
+- Estrato can be started twice, but a notebook opens in only one window at a time.
+- The keys in memory are not protected from being written to the swap space.
+- Double click and Ctrl+Left and Ctrl+Right follow the rules of Qt to find words.
+- In a narrow window, the status bar leaves out what does not fit. Rest the mouse on it to see
+  everything.

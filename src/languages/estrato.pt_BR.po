@@ -272,8 +272,8 @@ msgid "Move \"%s\" below \"%s\"?"
 msgstr "Mover \"%s\" para baixo de \"%s\"?"
 
 #: umainform.sconfirmmovenote
-msgid "You can turn this question off in Menu > Confirm Page Moves."
-msgstr "Você pode desligar esta pergunta em Menu > Confirmar Movimentação de Páginas."
+msgid "You can turn this question off in Menu > Preferences."
+msgstr "Você pode desligar esta pergunta em Menu > Preferências."
 
 #: umainform.smovedtotrash
 msgid "Moved \"%s\" to the Trash"

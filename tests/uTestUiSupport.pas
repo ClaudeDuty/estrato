@@ -114,7 +114,8 @@ begin
     AssertTrue('Lock on minimize', S.LockOnMinimize);
     AssertTrue('Lock on suspend', S.LockOnSuspend);
     AssertFalse('Close to tray', S.CloseToTray);
-    AssertTrue('Minimize to tray (decision BD)', S.MinimizeToTray);
+    AssertEquals('Minimize to tray: on Windows only (decisions BD and CX)',
+      {$IFDEF WINDOWS}True{$ELSE}False{$ENDIF}, S.MinimizeToTray);
     AssertTrue('Lock on close to tray (decision BF)', S.LockOnCloseToTray);
     AssertEquals('No last notebook', '', S.LastNotebook);
     AssertTrue('Confirm tree moves (decision AY)', S.ConfirmTreeMoves);
