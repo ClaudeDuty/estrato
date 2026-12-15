@@ -1,0 +1,15 @@
+object MainForm: TMainForm
+  Left = 350
+  Height = 550
+  Top = 250
+  Width = 800
+  Caption = 'Estrato'
+  Constraints.MinHeight = 350
+  Constraints.MinWidth = 500
+  Position = poScreenCenter
+  OnClose = FormClose
+  OnCreate = FormCreate
+  OnDestroy = FormDestroy
+  OnShow = FormShow
+  LCLVersion = '4.8.0.0'
+end

@@ -1,0 +1,1938 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: Estrato\n"
+"Language: pt_BR\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#: uactivitylog.sactivitycorrupt
+msgid "Record %d of the activity log is damaged."
+msgstr "O registro %d do log de atividades está danificado."
+
+#: ucommittext.screated
+msgid "Created \"%s\""
+msgstr "Página \"%s\" criada"
+
+#: ucommittext.sedited
+msgid "Edited \"%s\""
+msgstr "Página \"%s\" editada"
+
+#: ucommittext.srenamed
+msgid "Renamed \"%s\" to \"%s\""
+msgstr "\"%s\" renomeada para \"%s\""
+
+#: ucommittext.smovedto
+msgid "Moved \"%s\" to \"%s\""
+msgstr "\"%s\" movida para \"%s\""
+
+#: ucommittext.smovedtotop
+msgid "Moved \"%s\" to the top level"
+msgstr "\"%s\" movida para o nível principal"
+
+#: ucommittext.sreordered
+msgid "Changed the position of \"%s\""
+msgstr "Posição de \"%s\" alterada"
+
+#: ucommittext.sdeleted
+msgid "Moved \"%s\" to the Trash"
+msgstr "\"%s\" movida para a Lixeira"
+
+#: ucommittext.sdeletedwithsubpages
+msgid "Moved \"%s\" and its subpages to the Trash"
+msgstr "\"%s\" e suas subpáginas movidas para a Lixeira"
+
+#: ucommittext.srestored
+msgid "Restored \"%s\" from the Trash"
+msgstr "\"%s\" restaurada da Lixeira"
+
+#: ucommittext.sreverted
+msgid "Restored \"%s\" to the version of %s"
+msgstr "\"%s\" restaurada para a versão de %s"
+
+
+#: ucommittext.sunknowntitle
+msgid "(unknown page)"
+msgstr "(página desconhecida)"
+
+#: ucrypto.sinvalidkeysize
+msgid "Invalid key size: %d bytes (expected %d)."
+msgstr "Tamanho de chave inválido: %d bytes (esperado: %d)."
+
+#: ucrypto.sinvalidsaltsize
+msgid "Invalid salt size: %d bytes (at least %d required)."
+msgstr "Tamanho de sal inválido: %d bytes (mínimo: %d)."
+
+#: ucrypto.sinvalidkdfparams
+msgid "Invalid key derivation parameters."
+msgstr "Parâmetros de derivação de chave inválidos."
+
+#: ucrypto.sinvalidlength
+msgid "Invalid output length: %d."
+msgstr "Tamanho de saída inválido: %d."
+
+#: ucrypto.semptypassword
+msgid "The password cannot be empty."
+msgstr "A senha não pode ficar vazia."
+
+#: ucrypto.sauthfailed
+msgid "Decryption failed: the data is damaged or the key is wrong."
+msgstr "Falha ao decifrar: os dados estão danificados ou a chave está errada."
+
+#: udrafts.sdraftcorrupt
+msgid "The draft of a page is damaged."
+msgstr "O rascunho de uma página está danificado."
+
+#: udrafts.sdraftpagenotvisible
+msgid "A draft can only be saved for a page that is not in the Trash."
+msgstr "Só é possível salvar o rascunho de uma página que não está na Lixeira."
+
+#: uhistoryform.shistorycaption
+msgid "History of \"%s\""
+msgstr "Histórico de \"%s\""
+
+#: uhistoryform.scolnumber
+msgid "#"
+msgstr "#"
+
+#: uhistoryform.scoldate
+msgid "Date"
+msgstr "Data"
+
+#: uhistoryform.scoldescription
+msgid "Description"
+msgstr "Descrição"
+
+#: uhistoryform.srestoreversionbutton
+msgid "Restore This Version"
+msgstr "Restaurar Esta Versão"
+
+#: uhistoryform.scopytextbutton
+msgid "Copy Text"
+msgstr "Copiar Texto"
+
+#: uhistoryform.sclosebutton
+msgid "Close"
+msgstr "Fechar"
+
+#: uhistoryform.snoversions
+msgid "This page has no versions."
+msgstr "Esta página não tem versões."
+
+#: uhistoryform.sversionunavailable
+msgid "The text of this version cannot be read: %s"
+msgstr "Não foi possível ler o texto desta versão: %s"
+
+#: uhistoryform.sconfirmrevert
+msgid "Restore \"%s\" to the version of %s?\n\nThe current text stays in the history."
+msgstr "Restaurar \"%s\" para a versão de %s?\n\nO texto atual continua no histórico."
+
+#: uhistoryform.srestorebutton
+msgid "Restore"
+msgstr "Restaurar"
+
+#: uhistoryform.scancelbutton
+msgid "Cancel"
+msgstr "Cancelar"
+
+#: uhistoryform.ssametext
+msgid "This version has the same text as the current one."
+msgstr "Esta versão tem o mesmo texto da versão atual."
+
+#: umainform.sapptitle
+msgid "Estrato"
+msgstr "Estrato"
+
+#: umainform.stitlewithfile
+msgid "%s - Estrato"
+msgstr "%s - Estrato"
+
+#: umainform.smenu
+msgid "Menu"
+msgstr "Menu"
+
+#: umainform.smenuhint
+msgid "Notebook menu"
+msgstr "Menu do caderno"
+
+#: umainform.snewnotebookitem
+msgid "New Notebook..."
+msgstr "Novo Caderno..."
+
+#: umainform.sopennotebookitem
+msgid "Open Notebook..."
+msgstr "Abrir Caderno..."
+
+#: umainform.sclosenotebookitem
+msgid "Close Notebook"
+msgstr "Fechar Caderno"
+
+#: umainform.ssortitem
+msgid "Sort Pages Alphabetically"
+msgstr "Ordenar Páginas Alfabeticamente"
+
+#: umainform.sshowtreeitem
+msgid "Show Page Tree\tF9"
+msgstr "Mostrar Árvore de Páginas\tF9"
+
+#: umainform.sexititem
+msgid "Exit"
+msgstr "Sair"
+
+#: umainform.snewpage
+msgid "New Page"
+msgstr "Nova Página"
+
+#: umainform.snewpagehint
+msgid "New page next to the selected one (Ctrl+N)"
+msgstr "Nova página ao lado da selecionada (Ctrl+N)"
+
+#: umainform.snewsubpage
+msgid "New Subpage"
+msgstr "Nova Subpágina"
+
+#: umainform.snewsubpagehint
+msgid "New page inside the selected one (Ctrl+Shift+N)"
+msgstr "Nova página dentro da selecionada (Ctrl+Shift+N)"
+
+#: umainform.snewpageitem
+msgid "New Page...\tCtrl+N"
+msgstr "Nova Página...\tCtrl+N"
+
+#: umainform.snewsubpageitem
+msgid "New Subpage...\tCtrl+Shift+N"
+msgstr "Nova Subpágina...\tCtrl+Shift+N"
+
+#: umainform.srenameitem
+msgid "Rename...\tF2"
+msgstr "Renomear...\tF2"
+
+#: umainform.sdeleteitem
+msgid "Move to Trash\tDel"
+msgstr "Mover para a Lixeira\tDel"
+
+#: umainform.smovetoitem
+msgid "Move to..."
+msgstr "Mover para..."
+
+#: umainform.smoveupitem
+msgid "Move Up\tCtrl+Up"
+msgstr "Mover para Cima\tCtrl+↑"
+
+#: umainform.smovedownitem
+msgid "Move Down\tCtrl+Down"
+msgstr "Mover para Baixo\tCtrl+↓"
+
+#: umainform.snewpagecaption
+msgid "New Page"
+msgstr "Nova Página"
+
+#: umainform.snewsubpagecaption
+msgid "New Subpage in \"%s\""
+msgstr "Nova Subpágina em \"%s\""
+
+#: umainform.srenamecaption
+msgid "Rename Page"
+msgstr "Renomear Página"
+
+#: umainform.sdeletewithsubpages
+msgid "\"%s\" has subpages. What should happen to them?"
+msgstr "\"%s\" tem subpáginas. O que fazer com elas?"
+
+#: umainform.sdeletetakethem
+msgid "Move Them to the Trash Too"
+msgstr "Mover Também para a Lixeira"
+
+#: umainform.sdeletekeepthem
+msgid "Keep Them Here"
+msgstr "Manter Aqui"
+
+#: umainform.scancel
+msgid "Cancel"
+msgstr "Cancelar"
+
+#: umainform.smovebutton
+msgid "Move"
+msgstr "Mover"
+
+#: umainform.sconfirmmoveinto
+msgid "Move \"%s\" into \"%s\"?"
+msgstr "Mover \"%s\" para dentro de \"%s\"?"
+
+#: umainform.sconfirmmovetotop
+msgid "Move \"%s\" to the top level?"
+msgstr "Mover \"%s\" para o nível principal?"
+
+#: umainform.sconfirmmoveabove
+msgid "Move \"%s\" above \"%s\"?"
+msgstr "Mover \"%s\" para cima de \"%s\"?"
+
+#: umainform.sconfirmmovebelow
+msgid "Move \"%s\" below \"%s\"?"
+msgstr "Mover \"%s\" para baixo de \"%s\"?"
+
+#: umainform.sconfirmmovenote
+msgid "You can turn this question off in Menu > Confirm Page Moves."
+msgstr "Você pode desligar esta pergunta em Menu > Confirmar Movimentação de Páginas."
+
+#: umainform.smovedtotrash
+msgid "Moved \"%s\" to the Trash"
+msgstr "\"%s\" movida para a Lixeira"
+
+#: umainform.seditbutton
+msgid "Edit"
+msgstr "Editar"
+
+#: umainform.sedithint
+msgid "Edit this page (Ctrl+E)"
+msgstr "Editar esta página (Ctrl+E)"
+
+#: umainform.scommitbutton
+msgid "Commit"
+msgstr "Commit"
+
+#: umainform.scommithint
+msgid "Save this version and go back to reading (Ctrl+S)"
+msgstr "Gravar esta versão e voltar à leitura (Ctrl+S)"
+
+#: umainform.scommitmessagehint
+msgid "Commit message (optional)"
+msgstr "Mensagem do commit (opcional)"
+
+#: umainform.scommitallitem
+msgid "Commit All Drafts"
+msgstr "Commit de Todos os Rascunhos"
+
+#: umainform.scommitteddrafts
+msgid "Committed %d drafts"
+msgstr "Rascunhos commitados: %d"
+
+#: umainform.sleaveedit
+msgid "\"%s\" has changes that are not committed."
+msgstr "\"%s\" tem alterações sem commit."
+
+#: umainform.sleavecommit
+msgid "Commit"
+msgstr "Commit"
+
+#: umainform.sleavekeepdraft
+msgid "Keep Draft"
+msgstr "Manter Rascunho"
+
+#: umainform.sleavediscard
+msgid "Discard"
+msgstr "Descartar"
+
+#: umainform.sdraftnotice
+msgid "Uncommitted draft from %s."
+msgstr "Rascunho sem commit de %s."
+
+#: umainform.sdraftstalenotice
+msgid "Uncommitted draft from %s. The page changed after this draft was started."
+msgstr "Rascunho sem commit de %s. A página mudou depois que este rascunho começou."
+
+#: umainform.sdraftdamaged
+msgid "The draft of this page is damaged and cannot be read."
+msgstr "O rascunho desta página está danificado e não pode ser lido."
+
+#: umainform.sdraftcommit
+msgid "Commit"
+msgstr "Commit"
+
+#: umainform.sdraftcontinue
+msgid "Continue Editing"
+msgstr "Continuar Editando"
+
+#: umainform.sdraftdiscard
+msgid "Discard"
+msgstr "Descartar"
+
+#: umainform.sconfirmdiscarddraft
+msgid "Discard the draft of \"%s\"? Its text will be lost."
+msgstr "Descartar o rascunho de \"%s\"? O texto dele será perdido."
+
+#: umainform.sstatusediting
+msgid "Editing"
+msgstr "Editando"
+
+#: umainform.sstatusdraftsaved
+msgid "Editing - draft saved %s"
+msgstr "Editando - rascunho salvo às %s"
+
+#: umainform.sstatusdraftfailed
+msgid "Editing - draft not saved: %s"
+msgstr "Editando - rascunho não salvo: %s"
+
+#: umainform.sstatuscaret
+msgid "Ln %d, Col %d"
+msgstr "Lin %d, Col %d"
+
+#: umainform.slockbutton
+msgid "Lock"
+msgstr "Bloquear"
+
+#: umainform.slockhint
+msgid "Lock the notebook (Ctrl+L)"
+msgstr "Bloquear o caderno (Ctrl+L)"
+
+#: umainform.slockitem
+msgid "Lock\tCtrl+L"
+msgstr "Bloquear\tCtrl+L"
+
+#: umainform.sstatuslocked
+msgid "Locked"
+msgstr "Bloqueado"
+
+#: umainform.slockedtitle
+msgid "This notebook is locked."
+msgstr "Este caderno está bloqueado."
+
+#: umainform.slockedprompt
+msgid "Password:"
+msgstr "Senha:"
+
+#: umainform.sunlockbutton
+msgid "Unlock"
+msgstr "Desbloquear"
+
+#: umainform.sclosenotebookbutton
+msgid "Close Notebook"
+msgstr "Fechar Caderno"
+
+#: umainform.strayopen
+msgid "Open"
+msgstr "Abrir"
+
+#: umainform.straylock
+msgid "Lock"
+msgstr "Bloquear"
+
+#: umainform.strayexit
+msgid "Exit"
+msgstr "Sair"
+
+#: umainform.strayhintlocked
+msgid "Estrato (locked)"
+msgstr "Estrato (bloqueado)"
+
+#: umainform.strashitem
+msgid "Trash..."
+msgstr "Lixeira..."
+
+#: umainform.shistorybutton
+msgid "History"
+msgstr "Histórico"
+
+#: umainform.shistoryhint
+msgid "Versions of this page (Ctrl+Shift+H)"
+msgstr "Versões desta página (Ctrl+Shift+H)"
+
+#: umainform.shistoryitem
+msgid "Page History...\tCtrl+Shift+H"
+msgstr "Histórico da Página...\tCtrl+Shift+H"
+
+#: umainform.sfailedattemptssincelock
+msgid "There were %d wrong password attempts since the notebook was last unlocked, the last one at %s.\n\nIf that was not you, someone may be trying to open your notebook."
+msgstr "Houve %d tentativas de senha errada desde o último desbloqueio do caderno, a última em %s.\n\nSe não foi você, alguém pode estar tentando abrir o seu caderno."
+
+#: umainform.sopenfilter
+msgid "Estrato Notebook (*.estrato)|*.estrato|All Files (*.*)|*.*"
+msgstr "Caderno Estrato (*.estrato)|*.estrato|Todos os Arquivos (*.*)|*.*"
+
+#: umainform.sstatusreadonly
+msgid "Read-only"
+msgstr "Somente leitura"
+
+#: umainform.sstatusnonotebook
+msgid "No notebook open"
+msgstr "Nenhum caderno aberto"
+
+#: umainform.sstatuspagedates
+msgid "Modified %s"
+msgstr "Modificada em %s"
+
+#: umainform.spagehint
+msgid "Created: %s\nModified: %s"
+msgstr "Criada: %s\nModificada: %s"
+
+#: umainform.sstatusversion
+msgid "Version #%d, %s"
+msgstr "Versão #%d, %s"
+
+#: umainform.sstatusnoversion
+msgid "No versions yet"
+msgstr "Nenhuma versão ainda"
+
+#: umainform.sstatuszoom
+msgid "%d%%"
+msgstr "%d%%"
+
+#: umainform.sstatusprevious
+msgid "Last opened: %s on %s"
+msgstr "Última abertura: %s, no computador %s"
+
+#: umainform.sstatusprevioushere
+msgid "Last opened: %s"
+msgstr "Última abertura: %s"
+
+#: umainform.sstatusfirstopen
+msgid "First opening"
+msgstr "Primeira abertura"
+
+#: umainform.swelcome
+msgid "Welcome to Estrato.\n\nCreate a new notebook, or open one you already have?"
+msgstr "Bem-vindo ao Estrato.\n\nCriar um caderno novo ou abrir um que você já tem?"
+
+#: umainform.swelcomenew
+msgid "New Notebook"
+msgstr "Novo Caderno"
+
+#: umainform.swelcomeopen
+msgid "Open Notebook"
+msgstr "Abrir Caderno"
+
+#: umainform.swelcomelater
+msgid "Later"
+msgstr "Depois"
+
+#: umainform.sfailedattempts
+msgid "There were %d wrong password attempts since this notebook was last opened, the last one at %s.\n\nIf that was not you, someone may be trying to open your notebook."
+msgstr "Houve %d tentativas de senha errada desde a última abertura deste caderno, a última em %s.\n\nSe não foi você, alguém pode estar tentando abrir o seu caderno."
+
+#: umainform.smigrated
+msgid "This notebook was upgraded to the current format. A copy of the previous file was kept, still encrypted:\n%s"
+msgstr "Este caderno foi atualizado para o formato atual. Uma cópia do arquivo anterior foi mantida, ainda cifrada:\n%s"
+
+#: umovetoform.smovecaption
+msgid "Move \"%s\""
+msgstr "Mover \"%s\""
+
+#: umovetoform.stoplevel
+msgid "(Top Level)"
+msgstr "(Nível Principal)"
+
+#: umovetoform.smovebutton
+msgid "Move"
+msgstr "Mover"
+
+#: umovetoform.scancelbutton
+msgid "Cancel"
+msgstr "Cancelar"
+
+#: unewnotebookform.snewcaption
+msgid "New Notebook"
+msgstr "Novo Caderno"
+
+#: unewnotebookform.sfilelabel
+msgid "File:"
+msgstr "Arquivo:"
+
+#: unewnotebookform.sbrowse
+msgid "Browse..."
+msgstr "Procurar..."
+
+#: unewnotebookform.spasswordlabel
+msgid "Password:"
+msgstr "Senha:"
+
+#: unewnotebookform.srepeatlabel
+msgid "Repeat Password:"
+msgstr "Repetir Senha:"
+
+#: unewnotebookform.sslotlabel
+msgid "Password Name (shown only after unlocking):"
+msgstr "Nome da Senha (visível só depois de desbloquear):"
+
+#: unewnotebookform.sdefaultslotlabel
+msgid "Personal"
+msgstr "Pessoal"
+
+#: unewnotebookform.swarning
+msgid "If you forget the password, the notebook cannot be opened by anyone, including you. There is no way around the encryption. You can add other passwords and a recovery key later (Menu > Passwords)."
+msgstr "Se você esquecer a senha, ninguém conseguirá abrir o caderno, nem mesmo você. Não há como contornar a criptografia. Depois você pode adicionar outras senhas e uma chave de recuperação (Menu > Senhas)."
+
+#: unewnotebookform.screatebutton
+msgid "Create"
+msgstr "Criar"
+
+#: unewnotebookform.scancelbutton
+msgid "Cancel"
+msgstr "Cancelar"
+
+#: unewnotebookform.sfilter
+msgid "Estrato Notebook (*.estrato)|*.estrato"
+msgstr "Caderno Estrato (*.estrato)|*.estrato"
+
+#: unewnotebookform.sstrengthveryweak
+msgid "Very Weak"
+msgstr "Muito Fraca"
+
+#: unewnotebookform.sstrengthweak
+msgid "Weak"
+msgstr "Fraca"
+
+#: unewnotebookform.sstrengthfair
+msgid "Fair"
+msgstr "Razoável"
+
+#: unewnotebookform.sstrengthstrong
+msgid "Strong"
+msgstr "Forte"
+
+#: unewnotebookform.sstrengthverystrong
+msgid "Very Strong"
+msgstr "Muito Forte"
+
+#: unewnotebookform.sneedfile
+msgid "Choose where to save the notebook."
+msgstr "Escolha onde salvar o caderno."
+
+#: unewnotebookform.sneedpassword
+msgid "Type a password."
+msgstr "Digite uma senha."
+
+#: unewnotebookform.spasswordsdiffer
+msgid "The two passwords are different."
+msgstr "As duas senhas são diferentes."
+
+#: unewnotebookform.sconfirmweak
+msgid "This password is very weak. Anyone who copies the file could guess it. Use it anyway?"
+msgstr "Esta senha é muito fraca. Quem copiar o arquivo pode conseguir adivinhá-la. Usar mesmo assim?"
+
+#: unotebook.sduplicatepage
+msgid "Page %s already exists in the tree."
+msgstr "A página %s já existe na árvore."
+
+#: unotebook.sunknownpage
+msgid "Page %s does not exist in the tree."
+msgstr "A página %s não existe na árvore."
+
+#: unotebook.sunknownparent
+msgid "The parent page %s does not exist."
+msgstr "A página-mãe %s não existe."
+
+#: unotebook.sbadtree
+msgid "The notebook structure is damaged (%s)."
+msgstr "A estrutura do caderno está danificada (%s)."
+
+
+#: uobjects.sobjectcorrupt
+msgid "Content %s in the notebook is damaged."
+msgstr "O conteúdo %s do caderno está danificado."
+
+#: uobjects.sobjecttoolarge
+msgid "The text is too large (%d bytes; the limit is %d)."
+msgstr "O texto é grande demais (%d bytes; o limite é %d)."
+
+#: upagetitleform.stitlelabel
+msgid "Title:"
+msgstr "Título:"
+
+#: upagetitleform.sokbutton
+msgid "OK"
+msgstr "OK"
+
+#: upagetitleform.scancelbutton
+msgid "Cancel"
+msgstr "Cancelar"
+
+#: urepo.sunknowncommit
+msgid "The version %s does not exist."
+msgstr "A versão %s não existe."
+
+#: urepo.scorruptcommit
+msgid "Version %d of the notebook is damaged."
+msgstr "A versão %d do caderno está danificada."
+
+#: urepo.snopage
+msgid "The page does not exist."
+msgstr "A página não existe."
+
+#: urepo.spagenotvisible
+msgid "The page is in the Trash."
+msgstr "A página está na Lixeira."
+
+#: urepo.spagenotintrash
+msgid "The page is not in the Trash."
+msgstr "A página não está na Lixeira."
+
+#: urepo.semptytitle
+msgid "The page title cannot be empty."
+msgstr "O título da página não pode ficar vazio."
+
+#: urepo.sbadparent
+msgid "The chosen parent page does not exist or is in the Trash."
+msgstr "A página-mãe escolhida não existe ou está na Lixeira."
+
+#: urepo.smoveintoitself
+msgid "A page cannot be moved into itself or into one of its subpages."
+msgstr "Uma página não pode ser movida para dentro dela mesma ou de uma de suas subpáginas."
+
+#: urepo.spagenotinversion
+msgid "The page did not exist in that version."
+msgstr "A página não existia nessa versão."
+
+#: usqlite.ssqliteerror
+msgid "Database error (%d): %s"
+msgstr "Erro no banco de dados (%d): %s"
+
+#: usqlite.ssqlitenorow
+msgid "The query returned no rows."
+msgstr "A consulta não retornou nenhuma linha."
+
+#: usqlite.ssqlitecannotopen
+msgid "The file cannot be opened."
+msgstr "Não foi possível abrir o arquivo."
+
+#: ustore.sfileexists
+msgid "A file named \"%s\" already exists."
+msgstr "Já existe um arquivo chamado \"%s\"."
+
+#: ustore.sfilenotfound
+msgid "The file \"%s\" was not found."
+msgstr "O arquivo \"%s\" não foi encontrado."
+
+#: ustore.snotanotebook
+msgid "The file \"%s\" is not an Estrato notebook."
+msgstr "O arquivo \"%s\" não é um caderno do Estrato."
+
+#: ustore.slocked
+msgid "The notebook \"%s\" is already open in another window or program."
+msgstr "O caderno \"%s\" já está aberto em outra janela ou programa."
+
+#: ustore.sformattoonew
+msgid "The notebook \"%s\" uses format version %d, but this version of Estrato only reads up to version %d. Please update Estrato."
+msgstr "O caderno \"%s\" usa a versão %d do formato, mas esta versão do Estrato só lê até a versão %d. Atualize o Estrato."
+
+#: utrashform.strashcaption
+msgid "Trash"
+msgstr "Lixeira"
+
+#: utrashform.scolpage
+msgid "Page"
+msgstr "Página"
+
+#: utrashform.scoldeleted
+msgid "Deleted"
+msgstr "Excluída em"
+
+#: utrashform.scolsubpages
+msgid "Subpages"
+msgstr "Subpáginas"
+
+#: utrashform.srestorebutton
+msgid "Restore"
+msgstr "Restaurar"
+
+#: utrashform.shistorybutton
+msgid "Page History..."
+msgstr "Histórico da Página..."
+
+#: utrashform.sclosebutton
+msgid "Close"
+msgstr "Fechar"
+
+#: utrashform.semptytrash
+msgid "The Trash is empty."
+msgstr "A Lixeira está vazia."
+
+#: utrashform.sunknowntitle
+msgid "(unknown page)"
+msgstr "(página desconhecida)"
+
+#: uunlockform.sunlockcaption
+msgid "Unlock Notebook"
+msgstr "Desbloquear Caderno"
+
+#: uunlockform.spasswordfor
+msgid "Password for \"%s\":"
+msgstr "Senha de \"%s\":"
+
+#: uunlockform.sopenbutton
+msgid "Open"
+msgstr "Abrir"
+
+#: uunlockform.sothernotebook
+msgid "Open Another Notebook..."
+msgstr "Abrir Outro Caderno..."
+
+#: uunlockform.snewnotebook
+msgid "New Notebook..."
+msgstr "Novo Caderno..."
+
+#: uunlockform.scancelbutton
+msgid "Cancel"
+msgstr "Cancelar"
+
+#: uvault.swrongpassword
+msgid "The password is incorrect."
+msgstr "A senha está incorreta."
+
+#: uvault.slocked
+msgid "The notebook is locked."
+msgstr "O caderno está bloqueado."
+
+#: uvault.semptypassword
+msgid "The password cannot be empty."
+msgstr "A senha não pode ficar vazia."
+
+#: uvault.sbadkdfparams
+msgid "The notebook file is damaged: a key slot has invalid parameters."
+msgstr "O arquivo do caderno está danificado: um slot de chave tem parâmetros inválidos."
+
+#: uvault.snosuchslot
+msgid "Key slot %d does not exist."
+msgstr "O slot de chave %d não existe."
+
+#: uvault.sslotsfull
+msgid "This notebook already has the maximum of %d passwords."
+msgstr "Este caderno já tem o máximo de %d senhas."
+
+#: uvault.slastslot
+msgid "The last password of a notebook cannot be removed."
+msgstr "A última senha de um caderno não pode ser removida."
+
+#: uvault.srecoveryslotpassword
+msgid "A recovery key cannot be changed. Create a new recovery key and remove the old one instead."
+msgstr "Uma chave de recuperação não pode ser alterada. Crie uma chave de recuperação nova e remova a antiga."
+
+#: uvault.srekeynothingkept
+msgid "At least one password must be kept."
+msgstr "Pelo menos uma senha precisa ser mantida."
+
+#: uvault.srekeyduplicateslot
+msgid "Key slot %d is listed more than once."
+msgstr "O slot de chave %d aparece mais de uma vez."
+
+#: usearch.semptyterm
+msgid "Type something to search for."
+msgstr "Digite algo para buscar."
+
+#: usearch.sbadescape
+msgid "Invalid escape sequence \"%s\". Use \\n, \\r, \\t, \\xNN, \\uNNNN or \\\\."
+msgstr "Sequência de escape inválida \"%s\". Use \\n, \\r, \\t, \\xNN, \\uNNNN ou \\\\."
+
+#: usearch.sbadregex
+msgid "Invalid regular expression: %s"
+msgstr "Expressão regular inválida: %s"
+
+#: usearchhistory.ssearchhistorycorrupt
+msgid "Entry %d of the search history is damaged."
+msgstr "O item %d do histórico de buscas está danificado."
+
+#: usearchform.sfindcaption
+msgid "Find"
+msgstr "Localizar"
+
+#: usearchform.sreplacecaption
+msgid "Replace"
+msgstr "Substituir"
+
+#: usearchform.sfindtab
+msgid "Find"
+msgstr "Localizar"
+
+#: usearchform.sreplacetab
+msgid "Replace"
+msgstr "Substituir"
+
+#: usearchform.sfindlabel
+msgid "Find What:"
+msgstr "Localizar:"
+
+#: usearchform.sreplacelabel
+msgid "Replace With:"
+msgstr "Substituir Por:"
+
+#: usearchform.smatchcase
+msgid "Match Case"
+msgstr "Diferenciar Maiúsculas"
+
+#: usearchform.swholeword
+msgid "Whole Word"
+msgstr "Palavra Inteira"
+
+#: usearchform.signoreaccents
+msgid "Ignore Accents"
+msgstr "Ignorar Acentos"
+
+#: usearchform.swraparound
+msgid "Wrap Around"
+msgstr "Dar a Volta"
+
+#: usearchform.sinselection
+msgid "In Selection"
+msgstr "Só na Seleção"
+
+#: usearchform.smodegroup
+msgid "Search Mode"
+msgstr "Modo de Busca"
+
+#: usearchform.smodenormal
+msgid "Normal"
+msgstr "Normal"
+
+#: usearchform.smodeextended
+msgid "Extended (\\n, \\r, \\t, \\x.., \\u....)"
+msgstr "Estendido (\\n, \\r, \\t, \\x.., \\u....)"
+
+#: usearchform.smoderegex
+msgid "Regular Expression"
+msgstr "Expressão Regular"
+
+#: usearchform.sdotnewline
+msgid ". Matches Newline"
+msgstr ". Inclui Quebra de Linha"
+
+#: usearchform.sfindnextbutton
+msgid "Find Next"
+msgstr "Localizar Próxima"
+
+#: usearchform.sfindpreviousbutton
+msgid "Find Previous"
+msgstr "Localizar Anterior"
+
+#: usearchform.scountbutton
+msgid "Count"
+msgstr "Contar"
+
+#: usearchform.sfindallbutton
+msgid "Find All"
+msgstr "Localizar Todas"
+
+#: usearchform.sreplacebutton
+msgid "Replace"
+msgstr "Substituir"
+
+#: usearchform.sreplaceallbutton
+msgid "Replace All"
+msgstr "Substituir Todas"
+
+#: usearchform.sclosebutton
+msgid "Close"
+msgstr "Fechar"
+
+#: usearchform.snotfound
+msgid "Not found."
+msgstr "Não encontrado."
+
+#: usearchform.swrappedtostart
+msgid "Reached the end; continued from the start."
+msgstr "Chegou ao fim; continuou do início."
+
+#: usearchform.swrappedtoend
+msgid "Reached the start; continued from the end."
+msgstr "Chegou ao início; continuou do fim."
+
+#: usearchform.smatchcount
+msgid "Matches: %d"
+msgstr "Ocorrências: %d"
+
+#: usearchform.sreplacedcount
+msgid "Replacements: %d"
+msgstr "Substituições: %d"
+
+#: umainform.ssearchbutton
+msgid "Search"
+msgstr "Buscar"
+
+#: umainform.ssearchhint
+msgid "Find and replace in this page (Ctrl+F, Ctrl+H)"
+msgstr "Localizar e substituir nesta página (Ctrl+F, Ctrl+H)"
+
+#: umainform.sresultstitle
+msgid "Search Results"
+msgstr "Resultados da Busca"
+
+#: umainform.sresultsclose
+msgid "Close"
+msgstr "Fechar"
+
+#: umainform.sresultspage
+msgid "%s (%d)"
+msgstr "%s (%d)"
+
+#: umainform.sresultline
+msgid "Line %d: %s"
+msgstr "Linha %d: %s"
+
+#: umainform.scanceleditbutton
+msgid "Cancel"
+msgstr "Cancelar"
+
+#: umainform.scanceledithint
+msgid "Discard the changes and go back to reading"
+msgstr "Descartar as alterações e voltar à leitura"
+
+#: umainform.sconfirmcanceledit
+msgid "Discard the changes to \"%s\"? The text goes back to the last committed version. This cannot be undone."
+msgstr "Descartar as alterações em \"%s\"? O texto volta à última versão commitada. Isso não pode ser desfeito."
+
+#: umainform.sdiscardchangesbutton
+msgid "Discard Changes"
+msgstr "Descartar Alterações"
+
+#: umainform.skeepeditingbutton
+msgid "Keep Editing"
+msgstr "Continuar Editando"
+
+#: umainform.sclearhistoryitem
+msgid "Clear Search History..."
+msgstr "Limpar Histórico de Buscas..."
+
+#: umainform.sconfirmclearhistory
+msgid "Delete all the search terms saved in this notebook? This cannot be undone."
+msgstr "Apagar todos os termos de busca salvos neste caderno? Isso não pode ser desfeito."
+
+#: umainform.sclearbutton
+msgid "Delete"
+msgstr "Apagar"
+
+#: umainform.sforgetterms
+msgid "Search terms will no longer be saved. Also delete the ones already saved in this notebook?"
+msgstr "Os termos de busca não serão mais salvos. Apagar também os que já estão salvos neste caderno?"
+
+#: umainform.sforgetdelete
+msgid "Delete Them"
+msgstr "Apagar Termos"
+
+#: umainform.sforgetkeep
+msgid "Keep Them"
+msgstr "Manter Termos"
+
+#: umainform.shistorycleared
+msgid "Search history cleared"
+msgstr "Histórico de buscas apagado"
+
+#: usearchform.snotebookcaption
+msgid "Find in Notebook"
+msgstr "Localizar no Caderno"
+
+#: usearchform.snotebooktab
+msgid "Find in Notebook"
+msgstr "Localizar no Caderno"
+
+#: usearchform.sscopegroup
+msgid "Scope"
+msgstr "Escopo"
+
+#: usearchform.sscopecurrent
+msgid "Current Page"
+msgstr "Página Atual"
+
+#: usearchform.sscopesubpages
+msgid "Page and Subpages"
+msgstr "Página e Subpáginas"
+
+#: usearchform.sscopenotebook
+msgid "Whole Notebook"
+msgstr "Caderno Inteiro"
+
+#: usearchform.sincludetrash
+msgid "Include Trash"
+msgstr "Incluir a Lixeira"
+
+#: usearchform.soldversions
+msgid "Include Old Versions"
+msgstr "Incluir Versões Antigas"
+
+#: usearchform.stitlesonly
+msgid "Titles Only"
+msgstr "Só nos Títulos"
+
+#: usearchform.sstopbutton
+msgid "Stop"
+msgstr "Parar"
+
+#: usearchform.ssearchingprogress
+msgid "Searching... %d of %d"
+msgstr "Buscando... %d de %d"
+
+#: usearchform.snotebookcount
+msgid "Matches: %d (pages: %d)"
+msgstr "Ocorrências: %d (páginas: %d)"
+
+#: usearchform.sstoppedcount
+msgid "Stopped. Matches so far: %d (pages: %d)"
+msgstr "Interrompida. Ocorrências até aqui: %d (páginas: %d)"
+
+#: umainform.sresultversion
+msgid "%s - version #%d, %s"
+msgstr "%s - versão #%d, %s"
+
+#: umainform.sresultintrash
+msgid "%s (in the Trash)"
+msgstr "%s (na Lixeira)"
+
+
+
+
+
+
+
+
+
+
+#: umainform.snotebookhistoryitem
+msgid "Notebook History..."
+msgstr "Histórico do Caderno..."
+
+#: uhistoryform.scontenttab
+msgid "Content"
+msgstr "Conteúdo"
+
+#: uhistoryform.sdifftab
+msgid "Diff"
+msgstr "Diferenças"
+
+#: uhistoryform.scomparebutton
+msgid "Compare with Current"
+msgstr "Comparar com a Atual"
+
+#: uhistoryform.sdiffofversion
+msgid "Changes made in version #%d:"
+msgstr "Mudanças feitas na versão #%d:"
+
+#: uhistoryform.sdifftocurrent
+msgid "From version #%d to the current text:"
+msgstr "Da versão #%d até o texto atual:"
+
+#: uhistoryform.snodifferences
+msgid "No differences."
+msgstr "Nenhuma diferença."
+
+
+#: unotebookhistoryform.scaption
+msgid "Notebook History"
+msgstr "Histórico do Caderno"
+
+#: unotebookhistoryform.skindlabel
+msgid "Kind:"
+msgstr "Tipo:"
+
+#: unotebookhistoryform.stextlabel
+msgid "Text:"
+msgstr "Texto:"
+
+#: unotebookhistoryform.sallkinds
+msgid "All Kinds"
+msgstr "Todos os Tipos"
+
+#: unotebookhistoryform.skindcreate
+msgid "Create"
+msgstr "Criação"
+
+#: unotebookhistoryform.skindedit
+msgid "Edit"
+msgstr "Edição"
+
+#: unotebookhistoryform.skindrename
+msgid "Rename"
+msgstr "Renomeação"
+
+#: unotebookhistoryform.skindmove
+msgid "Move"
+msgstr "Movimentação"
+
+#: unotebookhistoryform.skindreorder
+msgid "Reorder"
+msgstr "Reordenação"
+
+#: unotebookhistoryform.skinddelete
+msgid "Move to Trash"
+msgstr "Ida para a Lixeira"
+
+#: unotebookhistoryform.skindrestore
+msgid "Restore from Trash"
+msgstr "Volta da Lixeira"
+
+#: unotebookhistoryform.skindrevert
+msgid "Restore Version"
+msgstr "Versão Restaurada"
+
+
+#: unotebookhistoryform.skindreplace
+msgid "Replace"
+msgstr "Substituição"
+
+#: unotebookhistoryform.scolnumber
+msgid "#"
+msgstr "#"
+
+#: unotebookhistoryform.scoldate
+msgid "Date"
+msgstr "Data"
+
+#: unotebookhistoryform.scoldescription
+msgid "Description"
+msgstr "Descrição"
+
+#: unotebookhistoryform.sdifftab
+msgid "Diff"
+msgstr "Diferenças"
+
+#: unotebookhistoryform.scontenttab
+msgid "Content"
+msgstr "Conteúdo"
+
+#: unotebookhistoryform.streetab
+msgid "Tree"
+msgstr "Árvore"
+
+
+#: unotebookhistoryform.scomparebutton
+msgid "Compare with Current"
+msgstr "Comparar com a Atual"
+
+#: unotebookhistoryform.scopytextbutton
+msgid "Copy Text"
+msgstr "Copiar Texto"
+
+#: unotebookhistoryform.sclosebutton
+msgid "Close"
+msgstr "Fechar"
+
+#: unotebookhistoryform.snotextchange
+msgid "This change did not alter any text."
+msgstr "Esta mudança não alterou nenhum texto."
+
+
+
+#: unotebookhistoryform.snodifferences
+msgid "No differences."
+msgstr "Nenhuma diferença."
+
+#: unotebookhistoryform.sintrash
+msgid "%s (in the Trash)"
+msgstr "%s (na Lixeira)"
+
+
+
+#: unotebookhistoryform.scancelbutton
+msgid "Cancel"
+msgstr "Cancelar"
+
+
+
+#: unotebookhistoryform.skindrestorenotebook
+msgid "Restore Notebook"
+msgstr "Restauração do Caderno"
+
+#: unotebookhistoryform.srestorenotebookbutton
+msgid "Restore Notebook to This Version"
+msgstr "Restaurar o Caderno a Esta Versão"
+
+#: unotebookhistoryform.sdifftocurrent
+msgid "From version #%d to the current notebook:"
+msgstr "Da versão #%d até o caderno atual:"
+
+#: unotebookhistoryform.sconfirmrestore
+msgid "Restore the whole notebook to version #%d (%s)?\n\nPages with another text: %d\nPages coming back from the Trash: %d\nPages going to the Trash: %d\nPages renamed or moved: %d\n\nNothing is deleted: the notebook as it is now stays in the history."
+msgstr "Restaurar o caderno inteiro para a versão #%d (%s)?\n\nPáginas com outro texto: %d\nPáginas que voltam da Lixeira: %d\nPáginas que vão para a Lixeira: %d\nPáginas renomeadas ou movidas: %d\n\nNada é apagado: o caderno como está agora continua no histórico."
+
+#: unotebookhistoryform.srestorebutton
+msgid "Restore Notebook"
+msgstr "Restaurar o Caderno"
+
+#: unotebookhistoryform.salreadythere
+msgid "The notebook is already as it was in this version."
+msgstr "O caderno já está como estava nesta versão."
+
+
+#: ucommittext.srestorednotebook
+msgid "Restored the notebook to version #%d"
+msgstr "Caderno restaurado para a versão #%d"
+
+#: ucommittext.smissingtitle
+msgid "(title missing)"
+msgstr "(título ausente)"
+
+#: urepo.srestoremissing
+msgid "That version cannot be restored: some of its content is missing from the file."
+msgstr "Essa versão não pode ser restaurada: parte do conteúdo dela está faltando no arquivo."
+
+#: uobjects.sobjectmissing
+msgid "Content %s is missing from the notebook file."
+msgstr "O conteúdo %s está faltando no arquivo do caderno."
+
+#: uhistoryform.sdiffunavailable
+msgid "One of the two texts cannot be read."
+msgstr "Um dos dois textos não pode ser lido."
+
+#: unotebookhistoryform.stextunavailable
+msgid "This text cannot be read."
+msgstr "Este texto não pode ser lido."
+
+#: unotebookhistoryform.sunknowntitle
+msgid "(title missing)"
+msgstr "(título ausente)"
+
+#: urepo.semptyfindterm
+msgid "The text to find cannot be empty."
+msgstr "O texto a localizar não pode ficar vazio."
+
+#: urepo.spagetwice
+msgid "The same page appears twice in the replacement."
+msgstr "A mesma página aparece duas vezes na substituição."
+
+#: unotebookreplace.schosenhasdraft
+msgid "The page \"%s\" has an uncommitted draft. Commit or discard it, then preview the replacement again."
+msgstr "A página \"%s\" tem um rascunho não commitado. Faça o commit ou descarte-o e depois visualize a substituição de novo."
+
+#: unotebookreplace.splanstale
+msgid "The page \"%s\" changed after the preview. Preview the replacement again."
+msgstr "A página \"%s\" mudou depois da visualização. Visualize a substituição de novo."
+
+#: ucommittext.sreplacedonepage
+msgid "Replaced \"%s\" with \"%s\" in 1 page"
+msgstr "Substituído \"%s\" por \"%s\" em 1 página"
+
+#: ucommittext.sreplacedpages
+msgid "Replaced \"%s\" with \"%s\" in %d pages"
+msgstr "Substituído \"%s\" por \"%s\" em %d páginas"
+
+#: ucommittext.stermmissing
+msgid "(term missing)"
+msgstr "(termo ausente)"
+
+#: usearchform.snotebookreplacecaption
+msgid "Replace in Notebook"
+msgstr "Substituir no Caderno"
+
+#: usearchform.snotebookreplacetab
+msgid "Replace in Notebook"
+msgstr "Substituir no Caderno"
+
+#: usearchform.spreviewbutton
+msgid "Preview..."
+msgstr "Visualizar..."
+
+#: usearchform.snothingtoreplace
+msgid "Nothing to replace: no page would change."
+msgstr "Nada a substituir: nenhuma página mudaria."
+
+#: usearchform.snotebookreplaced
+msgid "Replaced %d matches in %d pages."
+msgstr "%d ocorrências substituídas em %d páginas."
+
+#: usearchform.snotebookreplacedone
+msgid "Replaced %d matches in 1 page."
+msgstr "%d ocorrências substituídas em 1 página."
+
+#: ureplacepreviewform.spreviewcaption
+msgid "Replace in Notebook"
+msgstr "Substituir no Caderno"
+
+#: ureplacepreviewform.ssummary
+msgid "Replace \"%s\" with \"%s\": %d matches in %d pages."
+msgstr "Substituir \"%s\" por \"%s\": %d ocorrências em %d páginas."
+
+#: ureplacepreviewform.ssummaryonepage
+msgid "Replace \"%s\" with \"%s\": %d matches in 1 page."
+msgstr "Substituir \"%s\" por \"%s\": %d ocorrências em 1 página."
+
+#: ureplacepreviewform.scolpage
+msgid "Page"
+msgstr "Página"
+
+#: ureplacepreviewform.scolmatches
+msgid "Matches"
+msgstr "Ocorrências"
+
+#: ureplacepreviewform.scolnote
+msgid "Note"
+msgstr "Observação"
+
+#: ureplacepreviewform.shasdraft
+msgid "Has an uncommitted draft"
+msgstr "Tem um rascunho não commitado"
+
+#: ureplacepreviewform.sdrafthint
+msgid "Pages with an uncommitted draft are not changed. Commit or discard the draft, then preview again."
+msgstr "Páginas com rascunho não commitado não são alteradas. Faça o commit ou descarte o rascunho e depois visualize de novo."
+
+#: ureplacepreviewform.sreplacepagesbutton
+msgid "Replace in %d Pages"
+msgstr "Substituir em %d Páginas"
+
+#: ureplacepreviewform.sreplaceonepagebutton
+msgid "Replace in 1 Page"
+msgstr "Substituir em 1 Página"
+
+#: ureplacepreviewform.scheckallbutton
+msgid "Check All"
+msgstr "Marcar Todas"
+
+#: ureplacepreviewform.suncheckallbutton
+msgid "Uncheck All"
+msgstr "Desmarcar Todas"
+
+#: ureplacepreviewform.scancelbutton
+msgid "Cancel"
+msgstr "Cancelar"
+
+#: ureplacepreviewform.sreplacebutton
+msgid "Replace"
+msgstr "Substituir"
+
+#: ureplacepreviewform.sdiffofpage
+msgid "Changes in \"%s\":"
+msgstr "Mudanças em \"%s\":"
+
+#: ureplacepreviewform.sconfirmreplace
+msgid ""
+"Replace \"%s\" with \"%s\" in %d pages?\n"
+"\n"
+"This makes one new version of the notebook. To undo it, restore the notebook to the version before it in the Notebook History."
+msgstr ""
+"Substituir \"%s\" por \"%s\" em %d páginas?\n"
+"\n"
+"Isso cria uma versão nova do caderno. Para desfazer, restaure o caderno à versão anterior a ela no Histórico do Caderno."
+
+#: ureplacepreviewform.sconfirmreplaceone
+msgid ""
+"Replace \"%s\" with \"%s\" in 1 page?\n"
+"\n"
+"This makes one new version of the notebook. To undo it, restore the notebook to the version before it in the Notebook History."
+msgstr ""
+"Substituir \"%s\" por \"%s\" em 1 página?\n"
+"\n"
+"Isso cria uma versão nova do caderno. Para desfazer, restaure o caderno à versão anterior a ela no Histórico do Caderno."
+
+#: ureplacepreviewform.spathseparator
+msgid " / "
+msgstr " / "
+
+#: ustore.sbackupcheckfailed
+msgid "The backup copy \"%s\" could not be checked, so it was deleted."
+msgstr "A cópia de backup \"%s\" não pôde ser conferida e por isso foi apagada."
+
+#: usession.sbackuplocked
+msgid "The notebook is locked: unlock it to make a backup."
+msgstr "O caderno está bloqueado: desbloqueie-o para fazer um backup."
+
+#: usession.sbackupfolderfailed
+msgid "The backup folder \"%s\" could not be created."
+msgstr "A pasta de backup \"%s\" não pôde ser criada."
+
+#: umainform.sbackupnowitem
+msgid "Back Up Now"
+msgstr "Fazer Backup Agora"
+
+#: umainform.sbackupdone
+msgid "Backup saved: %s"
+msgstr "Backup salvo: %s"
+
+#: umainform.sbackupdonerotated
+msgid "Backup saved: %s (older backups removed: %d)"
+msgstr "Backup salvo: %s (backups antigos removidos: %d)"
+
+#: umainform.sautobackupfailed
+msgid "Automatic backup failed: %s"
+msgstr "O backup automático falhou: %s"
+
+#: umainform.spasswordsitem
+msgid "Passwords..."
+msgstr "Senhas..."
+
+#: upasswordinputform.snamelabel
+msgid "Password Name (shown only after unlocking):"
+msgstr "Nome da Senha (aparece só depois de desbloquear):"
+
+#: upasswordinputform.snewlabel
+msgid "New Password:"
+msgstr "Nova Senha:"
+
+#: upasswordinputform.srepeatlabel
+msgid "Repeat the New Password:"
+msgstr "Repita a Nova Senha:"
+
+#: upasswordinputform.sokbutton
+msgid "OK"
+msgstr "OK"
+
+#: upasswordinputform.scancelbutton
+msgid "Cancel"
+msgstr "Cancelar"
+
+#: upasswordinputform.sstrengthveryweak
+msgid "Very Weak"
+msgstr "Muito Fraca"
+
+#: upasswordinputform.sstrengthweak
+msgid "Weak"
+msgstr "Fraca"
+
+#: upasswordinputform.sstrengthfair
+msgid "Fair"
+msgstr "Razoável"
+
+#: upasswordinputform.sstrengthstrong
+msgid "Strong"
+msgstr "Forte"
+
+#: upasswordinputform.sstrengthverystrong
+msgid "Very Strong"
+msgstr "Muito Forte"
+
+#: upasswordinputform.sneedname
+msgid "Type a name for the password."
+msgstr "Digite um nome para a senha."
+
+#: upasswordinputform.sneedcurrent
+msgid "Type the password."
+msgstr "Digite a senha."
+
+#: upasswordinputform.sneednew
+msgid "Type the new password."
+msgstr "Digite a nova senha."
+
+#: upasswordinputform.spasswordsdiffer
+msgid "The two new passwords are different."
+msgstr "As duas senhas novas são diferentes."
+
+#: upasswordinputform.sconfirmweak
+msgid "This password is very weak. Anyone who copies the file could guess it. Use it anyway?"
+msgstr "Esta senha é muito fraca. Quem copiar o arquivo poderia adivinhá-la. Usar mesmo assim?"
+
+#: upasswordsform.spasswordscaption
+msgid "Passwords of This Notebook"
+msgstr "Senhas Deste Caderno"
+
+#: upasswordsform.sintro
+msgid "Any of these passwords opens the notebook. Their names are encrypted and shown only after unlocking."
+msgstr "Qualquer uma destas senhas abre o caderno. Os nomes ficam cifrados e só aparecem depois de desbloquear."
+
+#: upasswordsform.scolname
+msgid "Name"
+msgstr "Nome"
+
+#: upasswordsform.scolkind
+msgid "Kind"
+msgstr "Tipo"
+
+#: upasswordsform.scoluse
+msgid "In Use"
+msgstr "Em Uso"
+
+#: upasswordsform.skindpassword
+msgid "Password"
+msgstr "Senha"
+
+#: upasswordsform.skindrecovery
+msgid "Recovery Key"
+msgstr "Chave de Recuperação"
+
+#: upasswordsform.sinuse
+msgid "Opened with it"
+msgstr "Aberto com ela"
+
+#: upasswordsform.saddbutton
+msgid "Add Password..."
+msgstr "Adicionar Senha..."
+
+#: upasswordsform.schangebutton
+msgid "Change Password..."
+msgstr "Trocar Senha..."
+
+#: upasswordsform.sremovebutton
+msgid "Remove..."
+msgstr "Remover..."
+
+#: upasswordsform.srecoverybutton
+msgid "Generate Recovery Key..."
+msgstr "Gerar Chave de Recuperação..."
+
+#: upasswordsform.srekeybutton
+msgid "Change Master Key..."
+msgstr "Trocar a Chave Mestra..."
+
+#: upasswordsform.sclosebutton
+msgid "Close"
+msgstr "Fechar"
+
+#: upasswordsform.saddcaption
+msgid "Add Password"
+msgstr "Adicionar Senha"
+
+#: upasswordsform.saddintro
+msgid "The new password opens the notebook like the others."
+msgstr "A senha nova abre o caderno como as outras."
+
+#: upasswordsform.sdefaultname
+msgid "Password %d"
+msgstr "Senha %d"
+
+#: upasswordsform.sauthlabel
+msgid "A Current Password of the Notebook:"
+msgstr "Uma Senha Atual do Caderno:"
+
+#: upasswordsform.schangecaption
+msgid "Change Password"
+msgstr "Trocar Senha"
+
+#: upasswordsform.schangeintro
+msgid "Type the password you want to change and the new one. The other passwords stay as they are."
+msgstr "Digite a senha que quer trocar e a nova. As outras senhas continuam como estão."
+
+#: upasswordsform.schangecurrentlabel
+msgid "The Password to Change:"
+msgstr "A Senha a Trocar:"
+
+#: upasswordsform.sremovecaption
+msgid "Remove Password"
+msgstr "Remover Senha"
+
+#: upasswordsform.sconfirmremove
+msgid ""
+"Remove the password \"%s\"? It will no longer open the notebook.\n"
+"\n"
+"Backups made before now still open with it. If it may have leaked, also use Change Master Key and delete the old backups."
+msgstr ""
+"Remover a senha \"%s\"? Ela não vai mais abrir o caderno.\n"
+"\n"
+"Os backups feitos até agora continuam abrindo com ela. Se ela pode ter vazado, use também Trocar a Chave Mestra e apague os backups antigos."
+
+#: upasswordsform.sconfirmremoveinuse
+msgid "You opened the notebook with this password."
+msgstr "Você abriu o caderno com esta senha."
+
+#: upasswordsform.sremoveintro
+msgid "Removing \"%s\". Type a password of the notebook (it may be this one)."
+msgstr "Removendo \"%s\". Digite uma senha do caderno (pode ser esta mesma)."
+
+#: upasswordsform.srecoverycaption
+msgid "Generate Recovery Key"
+msgstr "Gerar Chave de Recuperação"
+
+#: upasswordsform.srecoveryintro
+msgid "A recovery key is a long random key that opens the notebook like a password. Write it down and keep it somewhere safe: it is the only way in if you forget every password. It is shown only once."
+msgstr "A chave de recuperação é uma chave longa e aleatória que abre o caderno como uma senha. Anote-a e guarde em lugar seguro: é a única entrada se você esquecer todas as senhas. Ela aparece uma vez só."
+
+#: upasswordsform.srekeycaption
+msgid "Change Master Key"
+msgstr "Trocar a Chave Mestra"
+
+#: upasswordsform.sadded
+msgid "Password \"%s\" added."
+msgstr "Senha \"%s\" adicionada."
+
+#: upasswordsform.schanged
+msgid "The password \"%s\" was changed."
+msgstr "A senha \"%s\" foi trocada."
+
+#: upasswordsform.sremoved
+msgid "Password \"%s\" removed."
+msgstr "Senha \"%s\" removida."
+
+#: upasswordsform.srecoveryadded
+msgid "Recovery key added."
+msgstr "Chave de recuperação adicionada."
+
+#: upasswordsform.srekeyed
+msgid "The master key was changed and the whole notebook re-encrypted."
+msgstr "A chave mestra foi trocada e o caderno inteiro foi cifrado de novo."
+
+#: upasswordsform.srekeyednorecovery
+msgid "The master key was changed and the whole notebook re-encrypted. The notebook has no recovery key now; you can generate a new one."
+msgstr "A chave mestra foi trocada e o caderno inteiro foi cifrado de novo. O caderno agora não tem chave de recuperação; você pode gerar uma nova."
+
+#: upasswordsform.swrongpassword
+msgid "Wrong password. Nothing was changed."
+msgstr "Senha errada. Nada foi alterado."
+
+#: upasswordsform.sworking
+msgid "Working..."
+msgstr "Trabalhando..."
+
+#: upasswordsform.skeycaption
+msgid "Recovery Key"
+msgstr "Chave de Recuperação"
+
+#: upasswordsform.skeytext
+msgid "Write this key down now, on paper, and keep it somewhere safe. It is not shown again and it is not saved anywhere outside the notebook."
+msgstr "Anote esta chave agora, no papel, e guarde em lugar seguro. Ela não aparece de novo e não fica gravada em nenhum lugar fora do caderno."
+
+#: upasswordsform.skeycopywarning
+msgid "Copy puts the key on the clipboard, where other programs can read it."
+msgstr "Copiar coloca a chave na área de transferência, onde outros programas podem lê-la."
+
+#: upasswordsform.scopybutton
+msgid "Copy"
+msgstr "Copiar"
+
+#: upasswordsform.swroteitbutton
+msgid "I Wrote It Down"
+msgstr "Já Anotei"
+
+#: upasswordsform.srekeyintro
+msgid "A new master key is made and the whole notebook is re-encrypted with it. Use it when a password may have leaked or after removing the password of someone who had access to the file."
+msgstr "Uma chave mestra nova é criada e o caderno inteiro é cifrado de novo com ela. Use quando uma senha pode ter vazado ou depois de remover a senha de alguém que teve acesso ao arquivo."
+
+#: upasswordsform.srekeyrows
+msgid "Type the password of each entry to keep. Entries left empty are removed."
+msgstr "Digite a senha de cada entrada que vai continuar. As entradas deixadas em branco são removidas."
+
+#: upasswordsform.srekeybackups
+msgid "Backups made before now still open with the old passwords: delete them if a password leaked."
+msgstr "Os backups feitos até agora continuam abrindo com as senhas antigas: apague-os se uma senha vazou."
+
+#: upasswordsform.srekeyrowlabel
+msgid "%s (%s):"
+msgstr "%s (%s):"
+
+#: upasswordsform.srekeybuttonok
+msgid "Change Master Key"
+msgstr "Trocar a Chave Mestra"
+
+#: upasswordsform.scancelbutton
+msgid "Cancel"
+msgstr "Cancelar"
+
+#: upasswordsform.srekeyneedone
+msgid "Type the password of at least one entry to keep."
+msgstr "Digite a senha de pelo menos uma entrada que vai continuar."
+
+#: umainform.sverifyitem
+msgid "Verify Integrity..."
+msgstr "Verificar Integridade..."
+
+#: uverifyform.sverifycaption
+msgid "Verify Integrity"
+msgstr "Verificar Integridade"
+
+#: uverifyform.schecked
+msgid "Checked: %d versions, %d objects, %d drafts, %d passwords."
+msgstr "Conferidos: %d versões, %d objetos, %d rascunhos, %d senhas."
+
+#: uverifyform.sallgood
+msgid "No problems found. The notebook is intact."
+msgstr "Nenhum problema encontrado. O caderno está íntegro."
+
+#: uverifyform.sproblems
+msgid "Problems found: %d."
+msgstr "Problemas encontrados: %d."
+
+#: uverifyform.sproblemsadvice
+msgid "Nothing was changed. Open the newest backup to see whether it is intact, and keep a copy of this file as it is."
+msgstr "Nada foi alterado. Abra o backup mais novo para ver se ele está íntegro, e guarde uma cópia deste arquivo como está."
+
+#: uverifyform.sorphans
+msgid "Objects that no version uses: %d. This is not a problem."
+msgstr "Objetos que nenhuma versão usa: %d. Isso não é um problema."
+
+#: uverifyform.scolproblem
+msgid "Problem"
+msgstr "Problema"
+
+#: uverifyform.scoldetail
+msgid "Detail"
+msgstr "Detalhe"
+
+#: uverifyform.sclosebutton
+msgid "Close"
+msgstr "Fechar"
+
+#: uverifyform.sbrokenchain
+msgid "The chain of versions is broken at version #%d."
+msgstr "A cadeia de versões está quebrada na versão #%d."
+
+#: uverifyform.scorruptcommit
+msgid "Version #%d is damaged."
+msgstr "A versão #%d está danificada."
+
+#: uverifyform.sheadmismatch
+msgid "The newest version recorded is not the last one in the file."
+msgstr "A versão mais nova registrada não é a última do arquivo."
+
+#: uverifyform.smissingobject
+msgid "Content used by version #%d is missing from the file."
+msgstr "Falta no arquivo um conteúdo usado pela versão #%d."
+
+#: uverifyform.scorruptobject
+msgid "Content used by version #%d is damaged."
+msgstr "Um conteúdo usado pela versão #%d está danificado."
+
+#: uverifyform.scorrupttree
+msgid "The page tree of version #%d is damaged."
+msgstr "A árvore de páginas da versão #%d está danificada."
+
+#: uverifyform.scorruptdraft
+msgid "The draft of the page \"%s\" is damaged."
+msgstr "O rascunho da página \"%s\" está danificado."
+
+#: uverifyform.scorruptdraftunknown
+msgid "The draft of a page is damaged."
+msgstr "O rascunho de uma página está danificado."
+
+#: uverifyform.scorruptslotlabel
+msgid "The name of password #%d is damaged."
+msgstr "O nome da senha #%d está danificado."
+
+#: umainform.spreferencesitem
+msgid "Preferences..."
+msgstr "Preferências..."
+
+#: umainform.slanguagerestart
+msgid "The new language applies the next time you start Estrato."
+msgstr "O novo idioma vale a partir da próxima vez que você abrir o Estrato."
+
+#: upreferencesform.sprefscaption
+msgid "Preferences"
+msgstr "Preferências"
+
+#: upreferencesform.stabgeneral
+msgid "General"
+msgstr "Geral"
+
+#: upreferencesform.stabeditor
+msgid "Editor"
+msgstr "Editor"
+
+#: upreferencesform.stabsecurity
+msgid "Security"
+msgstr "Segurança"
+
+#: upreferencesform.stabbackup
+msgid "Backup"
+msgstr "Backup"
+
+#: upreferencesform.sokbutton
+msgid "OK"
+msgstr "OK"
+
+#: upreferencesform.scancelbutton
+msgid "Cancel"
+msgstr "Cancelar"
+
+#: upreferencesform.slanguagelabel
+msgid "Language:"
+msgstr "Idioma:"
+
+#: upreferencesform.slanguagesystem
+msgid "System Language"
+msgstr "Idioma do Sistema"
+
+#: upreferencesform.slanguageenglish
+msgid "English"
+msgstr "English"
+
+#: upreferencesform.slanguageportuguese
+msgid "Português (Brasil)"
+msgstr "Português (Brasil)"
+
+#: upreferencesform.slanguagenote
+msgid "A new language applies after restarting Estrato."
+msgstr "Um novo idioma vale depois de reiniciar o Estrato."
+
+#: upreferencesform.ssortcheck
+msgid "Sort Pages Alphabetically"
+msgstr "Ordenar Páginas em Ordem Alfabética"
+
+#: upreferencesform.sconfirmcheck
+msgid "Confirm Before Dragging or Reordering Pages"
+msgstr "Confirmar Antes de Arrastar ou Reordenar Páginas"
+
+#: upreferencesform.sremembercheck
+msgid "Remember Search Terms"
+msgstr "Lembrar Termos de Busca"
+
+#: upreferencesform.sfontlabel
+msgid "Font:"
+msgstr "Fonte:"
+
+#: upreferencesform.ssizelabel
+msgid "Size:"
+msgstr "Tamanho:"
+
+#: upreferencesform.swrapcheck
+msgid "Word Wrap"
+msgstr "Quebra de Linha Automática"
+
+#: upreferencesform.streefontlabel
+msgid "Tree Font Size:"
+msgstr "Tamanho da Fonte da Árvore:"
+
+#: upreferencesform.streefontnote
+msgid "(0 = Windows default)"
+msgstr "(0 = padrão do Windows)"
+
+#: upreferencesform.slockafterlabel
+msgid "Lock After"
+msgstr "Bloquear Após"
+
+#: upreferencesform.slockminuteslabel
+msgid "Minutes Without Use (0 = Never)"
+msgstr "Minutos sem Uso (0 = Nunca)"
+
+#: upreferencesform.slockminimizecheck
+msgid "Lock When Minimized"
+msgstr "Bloquear ao Minimizar"
+
+#: upreferencesform.slocksuspendcheck
+msgid "Lock When the Computer Sleeps"
+msgstr "Bloquear Quando o Computador Suspender"
+
+#: upreferencesform.sminimizetraycheck
+msgid "Minimize to the Tray"
+msgstr "Minimizar para a Bandeja"
+
+#: upreferencesform.sclosetraycheck
+msgid "Close to the Tray"
+msgstr "Fechar para a Bandeja"
+
+#: upreferencesform.slockclosetraycheck
+msgid "Lock When Closing to the Tray"
+msgstr "Bloquear ao Fechar para a Bandeja"
+
+#: upreferencesform.sfolderlabel
+msgid "Backup Folder:"
+msgstr "Pasta de Backup:"
+
+#: upreferencesform.sbrowsebutton
+msgid "Browse..."
+msgstr "Procurar..."
+
+#: upreferencesform.sfolderhint
+msgid "Leave it empty to use the folder \"%s\" next to the notebook."
+msgstr "Deixe vazio para usar a pasta \"%s\" ao lado do caderno."
+
+#: upreferencesform.sautocheck
+msgid "Back Up Automatically Every"
+msgstr "Fazer Backup Automático a Cada"
+
+#: upreferencesform.sversionslabel
+msgid "Versions"
+msgstr "Versões"
+
+#: upreferencesform.skeeplabel
+msgid "Keep the Newest"
+msgstr "Manter as"
+
+#: upreferencesform.scopieslabel
+msgid "Copies (0 = Keep All)"
+msgstr "Cópias Mais Novas (0 = Manter Todas)"
+
+#: upreferencesform.slastbackup
+msgid "Last backup in this folder: version #%d, %s."
+msgstr "Último backup nesta pasta: versão #%d, %s."
+
+#: upreferencesform.snobackup
+msgid "There is no backup of this notebook in this folder yet."
+msgstr "Ainda não há backup deste caderno nesta pasta."
+
+#: upreferencesform.snonotebook
+msgid "Open a notebook to see its backups."
+msgstr "Abra um caderno para ver os backups dele."
+
+#: upreferencesform.sopenfolderbutton
+msgid "Open Folder"
+msgstr "Abrir Pasta"
+
+#: upreferencesform.schoosefolder
+msgid "Backup Folder"
+msgstr "Pasta de Backup"
+
+#: upreferencesform.sfoldermissing
+msgid "The folder \"%s\" does not exist yet. It is created with the first backup."
+msgstr "A pasta \"%s\" ainda não existe. Ela é criada no primeiro backup."

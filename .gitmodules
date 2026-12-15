@@ -1,0 +1,9 @@
+[submodule "libs/HashLib4Pascal"]
+	path = libs/HashLib4Pascal
+	url = https://github.com/Xor-el/HashLib4Pascal
+[submodule "libs/SimpleBaseLib4Pascal"]
+	path = libs/SimpleBaseLib4Pascal
+	url = https://github.com/Xor-el/SimpleBaseLib4Pascal
+[submodule "libs/CryptoLib4Pascal"]
+	path = libs/CryptoLib4Pascal
+	url = https://github.com/Xor-el/CryptoLib4Pascal

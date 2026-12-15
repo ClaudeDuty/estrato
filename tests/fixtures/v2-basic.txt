@@ -1,0 +1,8 @@
+# Estrato test fixture v2-basic (format version 2).
+# Test data only: these secrets protect nothing.
+# Content: see tests/make_fixture.lpr and tests/uTestFixtures.pas.
+password_1=fixture-password-v2
+password_2=fixture-second-v2
+recovery_key=B7EA-J57Z-XMV2-G3GG-YH6S-16TJ-02EF-K4BB
+notebook_id=f6f4fa4d-c8f9-4ca0-aa82-bca7ad00e8ca
+commit_count=13

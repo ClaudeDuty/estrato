@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <!-- Estrato icon: a rock with sedimentary layers (strata) and a keyhole.
+       Source of src/estrato.ico (16 to 256 pixels). -->
+  <defs>
+    <clipPath id="rock">
+      <path d="M40 96 L78 44 L150 30 L206 58 L236 120 L224 196 L170 230 L82 228 L28 186 L20 132 Z"/>
+    </clipPath>
+  </defs>
+  <g clip-path="url(#rock)">
+    <rect width="256" height="256" fill="#B4B2A9"/>
+    <path d="M0 88 C60 74 120 100 256 80 V256 H0Z" fill="#888780"/>
+    <path d="M0 132 C70 118 150 146 256 126 V256 H0Z" fill="#5F5E5A"/>
+    <path d="M0 178 C80 168 160 192 256 172 V256 H0Z" fill="#444441"/>
+  </g>
+  <path d="M40 96 L78 44 L150 30 L206 58 L236 120 L224 196 L170 230 L82 228 L28 186 L20 132 Z"
+    fill="none" stroke="#2C2C2A" stroke-width="10" stroke-linejoin="round"/>
+  <circle cx="128" cy="138" r="17" fill="#FAC775"/>
+  <path d="M119 146 H137 L141 176 H115 Z" fill="#FAC775"/>
+</svg>

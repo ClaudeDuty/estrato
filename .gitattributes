@@ -1,0 +1,3 @@
+# Notebook files (including test fixtures) are binary: never convert line endings.
+# Fixtures must stay byte-identical (CONTRIBUTING.md, rule 7).
+*.estrato binary

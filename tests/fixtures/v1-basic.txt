@@ -1,0 +1,9 @@
+# Estrato test fixture v1-basic (format version 1).
+# Test data only: these secrets protect nothing.
+# Slot 1: password_1, label "Personal"
+# Slot 2: password_2, label "Segunda senha ✓"
+# Slot 3: recovery_key, label "Recovery"
+password_1=fixture-password-v1
+password_2=fixture-second-v1
+recovery_key=5E63-PW6X-AQAV-0N8K-13ZK-ZW74-D6CZ-NVH6
+notebook_id=2627d7a4-41f5-4096-8e8f-088c4a3be0cc
