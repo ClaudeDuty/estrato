@@ -7,6 +7,8 @@ A notebook is a single `.estrato` file. Page text, titles, the page tree and the
 encrypted in it. Every change adds a version and no version is ever deleted, so any earlier text
 can be read, compared or restored.
 
+![The main window, with the page tree and the text of a page](docs/images/main.png)
+
 ## Features
 
 - Tree of pages and subpages, plain UTF-8 text
@@ -19,6 +21,18 @@ can be read, compared or restored.
 - Encrypted backups, manual and automatic
 - English and Brazilian Portuguese interface
 - `estrato-cli`, a command-line tool for the same files
+
+## Screenshots
+
+What a version changed, in the history of a page:
+
+![Page history with removed lines in red and added lines in green](docs/images/history.png)
+
+A search in the whole notebook:
+
+![Search results grouped by page, below the text](docs/images/search.png)
+
+The pictures show a demo notebook on Linux. On Windows, Estrato uses the native controls.
 
 ## Security
 
